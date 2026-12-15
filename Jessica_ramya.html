@@ -1,0 +1,405 @@
+<!doctype html><html><head><meta charset=utf8><meta name=viewport content="width=device-width,initial-scale=1,viewport-fit=cover"><style>:root{color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}html{scroll-padding-top:env(safe-area-inset-top,0px)}body{margin:0;padding:0;font:14px -apple-system,BlinkMacSystemFont,sans-serif;background:#fff;color:#000}img{max-width:100%}[hidden]:not([hidden=until-found i]){display:none!important}</style></head><body>
+<title>Jessica at Origin Tek</title>
+<meta name="claude:search" content="Personal portfolio page for Jessica, Bench Sales Recruiter at Origin Tek Solutions in Charlotte, NC. Browse what she does, the IT consultants she markets, her skills and process, and copy her contact details. Colourful design with a scrolling roles banner and animated gradients.">
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700&family=Inter:wght@400;500;600&display=swap">
+<style>
+/* Layout: sticky top bar, split hero (text + monogram card), then stacked sections on a 1080px column with card grids */
+:root {
+  --bg: #f5f3ff;
+  --surface: #ffffff;
+  --fg: #1b1640;
+  --muted: #5b5683;
+  --line: #e1dcfb;
+  --accent: #5b3df5;
+  --accent-ink: #ffffff;
+  --accent-soft: #ebe7ff;
+  --good: #14804f;
+  --c1: #6a4cff; --c2: #ff3d81; --c3: #ff9f1c; --c4: #00b8a9; --c5: #2d7ff9;
+  --on-grad: #ffffff;
+  --blobop: .38;
+  --display: "Bricolage Grotesque", "Segoe UI", system-ui, sans-serif;
+  --text: "Inter", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --radius: 10px;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --bg: #120f24; --surface: #1b1733; --fg: #eeeaff; --muted: #a9a2cf;
+    --line: #2d2750; --accent: #a592ff; --accent-ink: #14102e; --accent-soft: #2a2457; --good: #5fd49b;
+    --c1: #9a85ff; --c2: #ff6fa5; --c3: #ffb84d; --c4: #2fd9c8; --c5: #5aa0ff;
+    --on-grad: #14102e; --blobop: .26;
+    color-scheme: dark;
+  }
+}
+:root[data-theme="dark"] {
+  --bg: #120f24; --surface: #1b1733; --fg: #eeeaff; --muted: #a9a2cf;
+    --line: #2d2750; --accent: #a592ff; --accent-ink: #14102e; --accent-soft: #2a2457; --good: #5fd49b;
+    --c1: #9a85ff; --c2: #ff6fa5; --c3: #ffb84d; --c4: #2fd9c8; --c5: #5aa0ff;
+    --on-grad: #14102e; --blobop: .26;
+  color-scheme: dark;
+}
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; scroll-padding-top: 76px; }
+body {
+  background: var(--bg); color: var(--fg);
+  font: 400 16px/1.65 var(--text);
+  padding-block: 0;
+  padding-left: 0; padding-right: 0;
+}
+body::before { content: ""; position: fixed; inset: 0 0 auto; height: env(safe-area-inset-top, 0px); z-index: 30; background: var(--surface); }
+.wrap { max-width: 1080px; margin: 0 auto; padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px)); }
+h1, h2, h3 { font-family: var(--display); line-height: 1.12; margin: 0; text-wrap: balance; letter-spacing: -0.01em; }
+h2 { font-size: clamp(1.7rem, 4vw, 2.3rem); }
+h3 { font-size: 1.1rem; }
+p { margin: 0; }
+a { color: var(--accent); }
+:focus-visible { outline: 3px solid var(--accent); outline-offset: 2px; border-radius: 4px; }
+
+/* top bar */
+.bar { position: sticky; top: env(safe-area-inset-top, 0px); z-index: 20; background: var(--surface); border-bottom: 1px solid var(--line); }
+.bar .wrap { display: flex; align-items: center; gap: 16px; min-height: 60px; flex-wrap: wrap; padding-block: 8px; }
+.brand { font: 700 1.1rem var(--display); color: var(--fg); text-decoration: none; display: flex; align-items: center; gap: 10px; }
+.brand i { width: 30px; height: 30px; border-radius: 8px; background: var(--accent); color: var(--accent-ink); display: grid; place-items: center; font-style: normal; font-size: .95rem; }
+nav { display: flex; gap: 4px; flex-wrap: wrap; margin-left: auto; min-width: 0; }
+nav a { color: var(--muted); text-decoration: none; font-size: .9rem; font-weight: 500; padding: 6px 10px; border-radius: 6px; }
+nav a:hover { color: var(--fg); background: var(--accent-soft); }
+.theme { border: 1px solid var(--line); background: var(--bg); color: var(--fg); border-radius: 8px; width: 36px; height: 36px; cursor: pointer; font-size: 1rem; }
+
+/* hero */
+.hero { padding-block: 56px 48px; }
+.hero .wrap { display: grid; grid-template-columns: 1.3fr 1fr; gap: 40px; align-items: center; }
+.tag { display: inline-flex; gap: 8px; align-items: center; font-size: .82rem; font-weight: 600; color: var(--good); background: var(--accent-soft); border-radius: 99px; padding: 5px 12px; margin-bottom: 18px; }
+.tag::before { content: ""; width: 8px; height: 8px; border-radius: 50%; background: var(--good); }
+.hero h1 { font-size: clamp(2.6rem, 7vw, 4.4rem); }
+.role { font: 500 1.15rem var(--display); color: var(--accent); margin-top: 10px; }
+.lede { margin-top: 18px; color: var(--muted); max-width: 56ch; font-size: 1.05rem; }
+.btns { display: flex; gap: 10px; flex-wrap: wrap; margin-top: 26px; }
+.btn { display: inline-flex; align-items: center; gap: 8px; padding: 11px 18px; border-radius: 8px; font: 600 .95rem var(--text); text-decoration: none; border: 1px solid var(--accent); background: var(--accent); color: var(--accent-ink); cursor: pointer; }
+.btn.ghost { background: transparent; color: var(--accent); }
+.btn:hover { filter: brightness(1.08); }
+.card-id { background: var(--surface); border: 1px solid var(--line); border-radius: 16px; padding: 28px; display: grid; gap: 18px; justify-items: start; min-width: 0; }
+.mono { width: 96px; height: 96px; border-radius: 24px; background: var(--accent); color: var(--accent-ink); display: grid; place-items: center; font: 700 2.4rem var(--display); }
+.photo { width: 100%; aspect-ratio: 4 / 5; object-fit: cover; object-position: top; border-radius: 12px; display: block; }
+.card-id dl { margin: 0; display: grid; gap: 10px; width: 100%; }
+.card-id dt { font-size: .72rem; text-transform: uppercase; letter-spacing: .08em; color: var(--muted); }
+.card-id dd { margin: 0; font-weight: 500; overflow-wrap: anywhere; }
+
+/* sections */
+section { padding-block: 56px; }
+section + section { border-top: 1px solid var(--line); }
+.head { display: grid; gap: 10px; margin-bottom: 30px; max-width: 62ch; }
+.head p { color: var(--muted); }
+.about { display: grid; grid-template-columns: 1fr 1fr; gap: 36px; }
+.about p + p { margin-top: 14px; }
+.about .copy { color: var(--muted); }
+.about .copy strong { color: var(--fg); }
+.grid { display: grid; gap: 16px; grid-template-columns: repeat(3, 1fr); }
+.tile { background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius); padding: 22px; display: grid; gap: 8px; align-content: start; min-width: 0; }
+.tile p { color: var(--muted); font-size: .95rem; }
+.tile .k { font: 700 .8rem var(--display); color: var(--accent); letter-spacing: .06em; text-transform: uppercase; }
+
+/* roles filter */
+.chips { display: flex; gap: 8px; flex-wrap: wrap; margin-bottom: 22px; }
+.chip { border: 1px solid var(--line); background: var(--surface); color: var(--fg); padding: 7px 14px; border-radius: 99px; font: 500 .9rem var(--text); cursor: pointer; }
+.chip[aria-pressed="true"] { background: var(--accent); border-color: var(--accent); color: var(--accent-ink); }
+.role-card .go { margin-top: 6px; font-weight: 600; font-size: .9rem; color: var(--accent); background: none; border: 0; padding: 0; cursor: pointer; text-align: left; font-family: var(--text); }
+
+/* skills */
+.skills { display: grid; gap: 22px; grid-template-columns: repeat(3, 1fr); }
+.skills h3 { margin-bottom: 12px; }
+.pills { display: flex; flex-wrap: wrap; gap: 8px; }
+.pills span { background: var(--accent-soft); color: var(--fg); border-radius: 6px; padding: 5px 10px; font-size: .88rem; }
+
+/* process */
+.steps { list-style: none; margin: 0; padding: 0; display: grid; gap: 0; counter-reset: s; }
+.steps li { counter-increment: s; display: grid; grid-template-columns: 44px 1fr; gap: 16px; padding: 18px 0; border-top: 1px solid var(--line); }
+.steps li:last-child { border-bottom: 1px solid var(--line); }
+.steps li::before { content: counter(s); width: 36px; height: 36px; border-radius: 50%; background: var(--accent); color: var(--accent-ink); display: grid; place-items: center; font: 700 1rem var(--display); }
+.steps b { display: block; font-family: var(--display); font-size: 1.08rem; }
+.steps span { color: var(--muted); }
+
+/* contact */
+.contact { display: grid; grid-template-columns: 1fr; gap: 20px; max-width: 720px; }
+.panel { background: var(--surface); border: 1px solid var(--line); border-radius: 14px; padding: 26px; min-width: 0; }
+.panel h3 { margin-bottom: 6px; }
+.panel > p { color: var(--muted); margin-bottom: 16px; font-size: .95rem; }
+.row { display: grid; grid-template-columns: 90px 1fr auto; gap: 10px; align-items: center; padding: 11px 0; border-top: 1px solid var(--line); font-size: .95rem; }
+.row:first-of-type { border-top: 0; }
+.row span:first-child { color: var(--muted); font-size: .8rem; text-transform: uppercase; letter-spacing: .06em; }
+.row span:nth-child(2) { overflow-wrap: anywhere; min-width: 0; }
+.copy-btn { border: 1px solid var(--line); background: var(--bg); color: var(--fg); border-radius: 6px; padding: 4px 10px; font: 500 .8rem var(--text); cursor: pointer; }
+.copy-btn:hover { border-color: var(--accent); color: var(--accent); }
+form { display: grid; gap: 12px; }
+label { display: grid; gap: 5px; font-size: .85rem; font-weight: 600; }
+input, select, textarea { font: 400 .95rem var(--text); color: var(--fg); background: var(--bg); border: 1px solid var(--line); border-radius: 8px; padding: 10px 12px; width: 100%; min-width: 0; }
+textarea { min-height: 92px; resize: vertical; }
+.out { margin-top: 14px; display: grid; gap: 10px; }
+.out pre { margin: 0; white-space: pre-wrap; overflow-wrap: anywhere; background: var(--bg); border: 1px dashed var(--accent); border-radius: 8px; padding: 14px; font: 400 .88rem/1.55 var(--text); }
+.note { font-size: .82rem; color: var(--muted); }
+footer { padding-block: 28px; border-top: 1px solid var(--line); color: var(--muted); font-size: .88rem; }
+footer .wrap { display: flex; justify-content: space-between; gap: 12px; flex-wrap: wrap; }
+.toast { position: fixed; left: 50%; bottom: calc(18px + env(safe-area-inset-bottom, 0px)); transform: translateX(-50%); background: var(--fg); color: var(--bg); padding: 9px 16px; border-radius: 8px; font-size: .9rem; z-index: 40; }
+
+
+/* colour and motion */
+@property --a { syntax: "<angle>"; initial-value: 0deg; inherits: false; }
+@keyframes spin { to { --a: 360deg; } }
+@keyframes floaty { 0%, 100% { transform: translateY(0); } 50% { transform: translateY(-8px); } }
+@keyframes shine { to { background-position: 200% center; } }
+@keyframes pulse { 0% { box-shadow: 0 0 0 0 color-mix(in srgb, var(--good) 55%, transparent); } 100% { box-shadow: 0 0 0 10px transparent; } }
+@keyframes drift1 { to { transform: translate(70px, 40px) scale(1.18); } }
+@keyframes drift2 { to { transform: translate(-80px, 50px) scale(.88); } }
+@keyframes scroll { to { transform: translateX(-50%); } }
+.hero { position: relative; overflow: hidden; }
+.hero .wrap { position: relative; z-index: 1; }
+.blob { position: absolute; border-radius: 50%; filter: blur(70px); opacity: var(--blobop); pointer-events: none; z-index: 0; }
+.b1 { width: 340px; height: 340px; background: var(--c1); top: -90px; left: -70px; animation: drift1 14s ease-in-out infinite alternate; }
+.b2 { width: 300px; height: 300px; background: var(--c2); right: -50px; top: 10px; animation: drift2 16s ease-in-out infinite alternate; }
+.b3 { width: 260px; height: 260px; background: var(--c3); bottom: -110px; left: 38%; animation: drift1 18s ease-in-out infinite alternate-reverse; }
+.hero h1 {
+  background: linear-gradient(90deg, var(--c1), var(--c2), var(--c3), var(--c2), var(--c1));
+  background-size: 200% auto; -webkit-background-clip: text; background-clip: text;
+  color: var(--accent); -webkit-text-fill-color: transparent; animation: shine 7s linear infinite;
+}
+.role { color: var(--c2); }
+.tag::before { animation: pulse 1.8s ease-out infinite; }
+.brand i { background: linear-gradient(135deg, var(--c1), var(--c2)); color: var(--on-grad); }
+.btn:not(.ghost) { background: linear-gradient(135deg, var(--c1), var(--c2)); border-color: transparent; color: var(--on-grad); }
+.btn.ghost { border-color: var(--c1); color: var(--c1); }
+.btn { transition: transform .15s, box-shadow .15s; }
+.btn:hover { transform: translateY(-2px); box-shadow: 0 10px 20px -10px var(--c1); }
+.ring {
+  width: 100%; padding: 5px; border-radius: 20px;
+  background: conic-gradient(from var(--a), var(--c1), var(--c2), var(--c3), var(--c4), var(--c5), var(--c1));
+  animation: spin 7s linear infinite, floaty 5s ease-in-out infinite;
+}
+.ring .photo { border-radius: 15px; }
+.ring { width: 100%; max-width: 160px; }
+.card-id { position: relative; }
+.head h2::after { content: ""; display: block; width: 64px; height: 5px; border-radius: 3px; margin-top: 12px; background: linear-gradient(90deg, var(--c1), var(--c2), var(--c3)); }
+.marquee { overflow: hidden; background: linear-gradient(90deg, var(--c1), var(--c2), var(--c3)); color: var(--on-grad); padding: 13px 0; font: 600 .98rem var(--display); }
+.track { display: flex; width: max-content; animation: scroll 34s linear infinite; }
+.marquee:hover .track { animation-play-state: paused; }
+.track span { padding: 0 24px; white-space: nowrap; }
+.track span::before { content: ""; display: inline-block; width: 8px; height: 8px; border-radius: 50%; background: currentColor; opacity: .7; margin-right: 16px; vertical-align: middle; }
+.grid .tile:nth-child(5n+1) { --tc: var(--c1); }
+.grid .tile:nth-child(5n+2) { --tc: var(--c2); }
+.grid .tile:nth-child(5n+3) { --tc: var(--c3); }
+.grid .tile:nth-child(5n+4) { --tc: var(--c4); }
+.grid .tile:nth-child(5n+5) { --tc: var(--c5); }
+.tile { border-top: 5px solid var(--tc, var(--accent)); transition: transform .2s, box-shadow .2s; }
+.tile:hover { transform: translateY(-5px); box-shadow: 0 16px 28px -16px color-mix(in srgb, var(--tc, var(--accent)) 70%, transparent); }
+.tile .k { color: var(--tc, var(--accent)); }
+.chip { transition: transform .15s; }
+.chip:hover { transform: translateY(-2px); }
+.chip[aria-pressed="true"] { background: linear-gradient(135deg, var(--c1), var(--c2)); border-color: transparent; color: var(--on-grad); }
+.pills span { border: 1px solid color-mix(in srgb, var(--pc, var(--accent)) 45%, transparent); background: color-mix(in srgb, var(--pc, var(--accent)) 16%, transparent); transition: transform .15s; }
+.pills span:hover { transform: translateY(-2px); }
+.pills span:nth-child(5n+1) { --pc: var(--c1); }
+.pills span:nth-child(5n+2) { --pc: var(--c2); }
+.pills span:nth-child(5n+3) { --pc: var(--c3); }
+.pills span:nth-child(5n+4) { --pc: var(--c4); }
+.pills span:nth-child(5n+5) { --pc: var(--c5); }
+.skills > div:nth-child(1) h3 { color: var(--c1); }
+.skills > div:nth-child(2) h3 { color: var(--c2); }
+.skills > div:nth-child(3) h3 { color: var(--c4); }
+.steps li::before { background: linear-gradient(135deg, var(--c1), var(--c2)); color: var(--on-grad); }
+.steps li:nth-child(2n)::before { background: linear-gradient(135deg, var(--c4), var(--c5)); }
+.panel { position: relative; overflow: hidden; }
+.panel::before { content: ""; position: absolute; inset: 0 0 auto; height: 6px; background: linear-gradient(90deg, var(--c1), var(--c2), var(--c3), var(--c4)); }
+.panel h3 { margin-top: 6px; }
+.copy-btn:hover { border-color: var(--c2); color: var(--c2); }
+
+@media (max-width: 860px) {
+  .hero .wrap, .about { grid-template-columns: 1fr; }
+  .grid, .skills { grid-template-columns: 1fr 1fr; }
+}
+@media (max-width: 560px) {
+  .grid, .skills { grid-template-columns: 1fr; }
+  nav { display: none; }
+  .theme { margin-left: auto; }
+  .row { grid-template-columns: 1fr auto; }
+  .row span:first-child { grid-column: 1 / -1; }
+  section { padding-block: 40px; }
+  .hero { padding-block: 36px 32px; }
+}
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } *, *::before, *::after { animation: none !important; transition: none !important; } }
+</style>
+
+<header class="bar">
+  <div class="wrap">
+    <a class="brand" href="#top"><i>J</i>Jessica</a>
+    <nav aria-label="Sections">
+      <a href="#about">About</a><a href="#what">What I do</a><a href="#roles">Consultants</a><a href="#skills">Skills</a><a href="#process">Process</a><a href="#contact">Contact</a>
+    </nav>
+    <button class="theme" id="theme" type="button" aria-label="Switch light or dark theme">◐</button>
+  </div>
+</header>
+
+<main id="top">
+  <div class="hero">
+    <div class="blob b1"></div><div class="blob b2"></div><div class="blob b3"></div>
+    <div class="wrap">
+      <div>
+        <h1>Jessica</h1>
+        <p class="role">Bench Sales Recruiter</p>
+        <p class="lede">With 3 years of experience as a bench sales recruiter, I market Origin Tek Solutions' available IT consultants to prime vendors, implementation partners and direct clients, and get them placed on the right projects.</p>
+        <div class="btns">
+          <a class="btn" href="#contact">Get in touch</a>
+          <a class="btn ghost" href="https://www.linkedin.com/in/jessica-ramya-musham-62254024b/" target="_blank" rel="noopener">View LinkedIn</a>
+          <a class="btn ghost" href="https://originteksolutions.com/" target="_blank" rel="noopener">Company website</a>
+        </div>
+      </div>
+      <aside class="card-id" aria-label="Contact summary">
+        <div class="ring"><img class="photo" alt="Jessica, Bench Sales Recruiter" src="data:image/jpeg;base64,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"></div>
+        <dl>
+          <div><dt>Company</dt><dd>Origin Tek Solutions</dd></div>
+          <div><dt>Experience</dt><dd>3 years</dd></div>
+          <div><dt>Location</dt><dd>Charlotte, North Carolina</dd></div>
+          <div><dt>Direct</dt><dd>470-870-9059</dd></div>
+          <div><dt>Email</dt><dd>Jessica@originteksolutions.com</dd></div>
+        </dl>
+      </aside>
+    </div>
+  </div>
+
+  <div class="marquee" aria-hidden="true"><div class="track"><span>Java Developer</span><span>.NET Developer</span><span>Python Developer</span><span>Cloud / DevOps Engineer</span><span>Cybersecurity Engineer</span><span>Data Engineer</span><span>AI / ML Engineer</span><span>QA / Test Engineer</span><span>Business Analyst</span><span>Java Developer</span><span>.NET Developer</span><span>Python Developer</span><span>Cloud / DevOps Engineer</span><span>Cybersecurity Engineer</span><span>Data Engineer</span><span>AI / ML Engineer</span><span>QA / Test Engineer</span><span>Business Analyst</span></div></div>
+
+  <section id="about"><div class="wrap">
+    <div class="head"><h2>About me</h2></div>
+    <div class="about">
+      <div class="copy">
+        <p>I am a Bench Sales Recruiter at Origin Tek Solutions with 3 years of experience in IT staffing. I <strong>market our available consultants</strong> to prime vendors, implementation partners and direct clients, so every consultant gets in front of the right requirements.</p>
+        <p>I start with the consultant: skills, project history, availability, rate and work authorization. Then I look for open requirements that fit and submit the strongest match.</p>
+      </div>
+      <div class="copy">
+        <p>I believe bench sales works on speed and honesty. Vendors get accurate profiles and quick answers. Consultants get a clear picture of every opportunity and regular updates on where they stand.</p>
+        <p>I stay in touch through submission, interviews and negotiation, until the consultant has a confirmed start date.</p>
+      </div>
+    </div>
+  </div></section>
+
+  <section id="what"><div class="wrap">
+    <div class="head"><h2>What I do</h2><p>From a consultant's profile to a confirmed start date.</p></div>
+    <div class="grid">
+      <div class="tile"><h3>Consultant marketing</h3><p>Promote available consultants to prime vendors, implementation partners and clients through email, calls and professional networks.</p></div>
+      <div class="tile"><h3>Requirement matching</h3><p>Find open requirements and match them to consultants by skills, experience, location, availability and work authorization.</p></div>
+      <div class="tile"><h3>Submissions</h3><p>Prepare and send formatted profiles to vendors and clients, then follow up until I get a response.</p></div>
+      <div class="tile"><h3>Interview coordination</h3><p>Schedule interviews, prepare consultants for each round and pass feedback back to both sides.</p></div>
+      <div class="tile"><h3>Rates and terms</h3><p>Negotiate rates and engagement type across C2C and 1099, and confirm start dates.</p></div>
+      <div class="tile"><h3>Vendor relationships</h3><p>Keep regular contact with vendors and clients so new requirements reach me early.</p></div>
+    </div>
+  </div></section>
+
+  <section id="roles"><div class="wrap">
+    <div class="head"><h2>Consultants I market</h2><p>Profiles I market most often. Filter by area.</p></div>
+    <div class="chips" id="chips" role="group" aria-label="Filter roles"></div>
+    <div class="grid" id="roleGrid"></div>
+  </div></section>
+
+  <section id="skills"><div class="wrap">
+    <div class="head"><h2>Skills</h2><p>What I market, and the tools I use to do it.</p></div>
+    <div class="skills">
+      <div><h3>Bench sales</h3><div class="pills"><span>Bench marketing</span><span>Requirement sourcing</span><span>Profile matching</span><span>Vendor outreach</span><span>Submissions</span><span>Rate negotiation</span><span>Interview coordination</span><span>C2C / 1099</span><span>Work authorization checks</span></div></div>
+      <div><h3>IT areas</h3><div class="pills"><span>Java / .NET / Python</span><span>Cloud and DevOps</span><span>Cybersecurity</span><span>Data engineering</span><span>AI and ML</span><span>QA and testing</span><span>Business analysis</span><span>ERP and enterprise apps</span></div></div>
+      <div><h3>Tools</h3><div class="pills"><span>LinkedIn</span><span>Job boards</span><span>Applicant tracking systems</span><span>Email and phone outreach</span><span>Microsoft Office</span><span>AI tools</span></div></div>
+    </div>
+  </div></section>
+
+  <section id="process"><div class="wrap">
+    <div class="head"><h2>How I work</h2><p>The same five steps for every consultant.</p></div>
+    <ol class="steps">
+      <li><div><b>Know the consultant</b><span>Review skills, project history, availability, rate expectations and work authorization.</span></div></li>
+      <li><div><b>Find requirements</b><span>Search vendor lists, job boards and client contacts for roles that fit.</span></div></li>
+      <li><div><b>Market and submit</b><span>Send a clear profile to the right vendor or client and follow up quickly.</span></div></li>
+      <li><div><b>Interview and negotiate</b><span>Prepare the consultant, coordinate rounds, then agree rate and terms.</span></div></li>
+      <li><div><b>Close and check in</b><span>Confirm the start date and keep in touch after placement.</span></div></li>
+    </ol>
+  </div></section>
+
+  <section id="contact"><div class="wrap">
+    <div class="head"><h2>Let's connect</h2><p>Have an open requirement that needs a consultant? Reach out.</p></div>
+    <div class="contact">
+      <div class="panel">
+        <h3>Contact details</h3>
+        <p>Tap copy to keep a detail.</p>
+        <div class="row"><span>Name</span><span>Jessica</span><span></span></div>
+        <div class="row"><span>Title</span><span>Bench Sales Recruiter</span><span></span></div>
+        <div class="row"><span>Company</span><span>Origin Tek Solutions</span><span></span></div>
+        <div class="row"><span>Phone (D)</span><span><a href="tel:+14708709059">470-870-9059</a></span><button class="copy-btn" type="button" data-copy="470-870-9059">Copy</button></div>
+        <div class="row"><span>Email</span><span><a href="mailto:Jessica@originteksolutions.com">Jessica@originteksolutions.com</a></span><button class="copy-btn" type="button" data-copy="Jessica@originteksolutions.com">Copy</button></div>
+        <div class="row"><span>LinkedIn</span><span><a href="https://www.linkedin.com/in/jessica-ramya-musham-62254024b/" target="_blank" rel="noopener">linkedin.com/in/jessica-ramya-musham-62254024b</a></span><button class="copy-btn" type="button" data-copy="https://www.linkedin.com/in/jessica-ramya-musham-62254024b/">Copy</button></div>
+        <div class="row"><span>Website</span><span><a href="https://originteksolutions.com/" target="_blank" rel="noopener">originteksolutions.com</a></span><button class="copy-btn" type="button" data-copy="https://originteksolutions.com/">Copy</button></div>
+        <div class="row"><span>Address</span><span>9700 Research Dr # 122, Charlotte, NC 28262</span><button class="copy-btn" type="button" data-copy="9700 Research Dr # 122, Charlotte, NC 28262">Copy</button></div>
+      </div>
+    </div>
+  </div></section>
+</main>
+
+<footer><div class="wrap"><span>© Jessica · Origin Tek Solutions</span><span>9700 Research Dr # 122, Charlotte, NC 28262</span></div></footer>
+
+<script>
+(function () {
+  var ROLES = [
+    ["Java Developer", "Software", "Backend and enterprise application development."],
+    [".NET Developer", "Software", "C# and .NET application development."],
+    ["Python Developer", "Software", "Applications, automation and data-driven development."],
+    ["Cloud / DevOps Engineer", "Cloud & Security", "Cloud platforms, CI/CD and infrastructure automation."],
+    ["Cybersecurity Engineer", "Cloud & Security", "Security engineering and risk protection."],
+    ["Data Engineer", "Data & AI", "Pipelines, warehousing and big data platforms."],
+    ["AI / ML Engineer", "Data & AI", "Machine learning, generative AI and data science."],
+    ["QA / Test Engineer", "QA & Business", "Manual and automation testing."],
+    ["Business Analyst", "QA & Business", "Requirements, process analysis and stakeholder work."]
+  ];
+  var AREAS = ["All"].concat(ROLES.map(function (r) { return r[1]; }).filter(function (v, i, a) { return a.indexOf(v) === i; }));
+  var chips = document.getElementById("chips"), grid = document.getElementById("roleGrid");
+  var area = "All";
+
+  function toast(msg) {
+    var t = document.createElement("div"); t.className = "toast"; t.textContent = msg; t.setAttribute("role", "status");
+    document.body.appendChild(t); setTimeout(function () { t.remove(); }, 1800);
+  }
+  function copy(text, ok) {
+    function fallback() {
+      var ta = document.createElement("textarea"); ta.value = text; document.body.appendChild(ta); ta.select();
+      try { document.execCommand("copy"); toast(ok); } catch (e) { toast("Select the text and copy it"); }
+      ta.remove();
+    }
+    try { navigator.clipboard.writeText(text).then(function () { toast(ok); }, fallback); } catch (e) { fallback(); }
+  }
+
+  function drawChips() {
+    chips.innerHTML = "";
+    AREAS.forEach(function (a) {
+      var b = document.createElement("button"); b.type = "button"; b.className = "chip"; b.textContent = a;
+      b.setAttribute("aria-pressed", a === area ? "true" : "false");
+      b.onclick = function () { area = a; drawChips(); drawRoles(); };
+      chips.appendChild(b);
+    });
+  }
+  function drawRoles() {
+    grid.innerHTML = "";
+    ROLES.filter(function (r) { return area === "All" || r[1] === area; }).forEach(function (r) {
+      var d = document.createElement("div"); d.className = "tile role-card";
+      d.innerHTML = '<span class="k"></span><h3></h3><p></p>';
+      d.querySelector(".k").textContent = r[1]; d.querySelector("h3").textContent = r[0]; d.querySelector("p").textContent = r[2];
+      grid.appendChild(d);
+    });
+  }
+  drawChips(); drawRoles();
+
+  document.querySelectorAll("[data-copy]").forEach(function (b) {
+    b.onclick = function () { copy(b.getAttribute("data-copy"), "Copied"); };
+  });
+
+
+  document.getElementById("theme").onclick = function () {
+    var r = document.documentElement, cur = r.getAttribute("data-theme");
+    if (!cur) cur = matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light";
+    r.setAttribute("data-theme", cur === "dark" ? "light" : "dark");
+  };
+})();
+</script>
+
+</body></html>
